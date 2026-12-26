@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useContext } from 'react'
+import { useEffect, useRef, useContext } from 'react'
 import { Container, Row, Button } from 'reactstrap'
 import { NavLink, Link, useNavigate } from 'react-router-dom'
 import Logo from '../../assets/images/logo.png'

@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect, useContext } from 'react'
+import { useState, useRef, useEffect, useContext } from 'react'
 import '../styles/tour-details.css'
 // import tourData from '../assets/data/tours'
 import { Container, Row, Col, Form, ListGroup } from 'reactstrap'
@@ -22,7 +22,7 @@ const TourDetails = () => {
 
    const { photo, title, desc, price, reviews, city, address, distance, maxGroupSize } = tour
 
-   const { totalRating, avgRating } = calculateAvgRating(reviews)
+   const { avgRating } = calculateAvgRating(reviews)
 
    const options = { day: 'numeric', month: 'long', year: 'numeric' }
 

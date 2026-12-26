@@ -1,4 +1,4 @@
-import React from 'react'
+
 import './service-card.css'
 
 const ServiceCard = ({ item }) => {

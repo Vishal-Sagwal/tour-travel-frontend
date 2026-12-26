@@ -1,4 +1,4 @@
-import React, { useRef } from 'react'
+import { useRef } from 'react'
 import './search-bar.css'
 import { Col, Form, FormGroup } from 'reactstrap'
 import { BASE_URL } from '../utils/config'
